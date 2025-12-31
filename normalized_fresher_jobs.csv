@@ -1,0 +1,73 @@
+job_id,source_site,company,title,location,work_mode,job_url,apply_url,date_posted,posted_within_24h,employment_type,min_salary,max_salary,salary_period,currency,experience_min,experience_max,skills_extracted,easy_apply,referral_allowed,description,raw_source_id
+35113f692d09714a84da4255b724f7e38a184eb5,linkedin,Wake Up Whistle,MERN Stack Developer Intern – (Remove Fresher Tag),,UNKNOWN,https://www.linkedin.com/jobs/view/4329728446,https://www.linkedin.com/jobs/view/4329728446,,False,UNKNOWN,,,,,,,,True,True,,li-4329728446
+ee5bec37a1f7ecd86e3a4ca984092bf9c7e4e117,linkedin,Wake Up Whistle,MERN Stack Developer Intern – (Remove Fresher Tag),,UNKNOWN,https://www.linkedin.com/jobs/view/4329738170,https://www.linkedin.com/jobs/view/4329738170,,False,UNKNOWN,,,,,,,,True,True,,li-4329738170
+30641d5565bfc2f2badf38bd50997f2a0f1bb506,glassdoor,Innovate Tech IT LLC,Artificial Intelligence Engineer,,REMOTE,https://www.glassdoor.com/job-listing/j?jl=1009958490011,https://www.glassdoor.com/job-listing/j?jl=1009958490011,2025-12-04,False,UNKNOWN,80000.0,140000.0,direct_data,USD,0.0,1.0,"aws,azure,ci/cd,django,docker,gcp,java,node,python,react,scala,sql",False,True,"**Position:** Software Engineer  
+**Experience:** 0 to 3 Years  
+**Employment Type:** Full\-time
+
+**About the Role**
+
+We are looking for a passionate and skilled Software Engineer to join our development team. The ideal candidate should have strong programming fundamentals, an understanding of software development practices, and the ability to build reliable and scalable applications. Freshers with solid project or internship experience are encouraged to apply.
+
+**Key Responsibilities**
+
+* Design, develop, test, and maintain high\-quality software applications.
+* Collaborate with cross\-functional teams to understand requirements and translate them into technical solutions.
+* Write clean, efficient, and well\-documented code following best practices.
+* Debug, troubleshoot, and optimize application performance.
+* Participate in code reviews and contribute to improving overall code quality.
+* Implement new features, enhance existing functionality, and fix bugs as needed.
+* Work with databases, APIs, and cloud technologies as part of the application stack.
+* Stay updated with emerging technologies and adopt them where appropriate.
+* Document workflows, architecture, and development processes.
+
+**Required Skills**
+
+* Strong knowledge of at least one programming language (Python, Java, JavaScript, C\+\+, etc.).
+* Understanding of data structures, algorithms, and object\-oriented programming.
+* Experience with web or application development frameworks (e.g., React, Node.js, Django, Spring Boot).
+* Familiarity with databases (SQL or NoSQL).
+* Good understanding of REST APIs, version control (Git), and software lifecycle.
+* Problem\-solving skills and the ability to work in a collaborative environment.
+* Exposure to building projects through internships, hackathons, or academic work.
+
+**Good to Have (Not Mandatory)**
+
+* Knowledge of cloud platforms (AWS, Azure, GCP).
+* Experience with DevOps tools like Docker, CI/CD pipelines.
+* Familiarity with microservices architecture.
+* Understanding of testing frameworks and writing unit/integration tests.
+* Experience with Agile methodologies (Scrum/Kanban).
+* Contribution to open\-source or involvement in tech communities.
+
+**Qualifications**
+
+* Master’s degree in Computer Science, Software Engineering, IT, or related fields.
+* Relevant internship or project experience is a plus.
+
+**Why Join Us?**
+
+* Opportunity to work on challenging and innovative software projects.
+* Collaborative and growth\-oriented team environment.
+* Continuous learning through real\-world development experience.
+* Exposure to modern tools, technologies, and engineering practices.
+
+Job Type: Full\-time
+
+Pay: $80,000\.00 \- $140,000\.00 per year
+
+Work Location: Remote",gd-1009958490011
+e25a0d9d91e86c02475bd17e43b45fe018cc07bd,linkedin,Webkit24,Junior Software Engineer,,UNKNOWN,https://www.linkedin.com/jobs/view/4329751723,https://www.linkedin.com/jobs/view/4329751723,2025-12-30,False,UNKNOWN,,,,,,,,True,True,,li-4329751723
+0c3e99e620cb9642d2c4b682bc5ee602593a74a9,linkedin,Eldenhall Research,Software Engineer Fresher,,UNKNOWN,https://www.linkedin.com/jobs/view/4329470914,https://www.linkedin.com/jobs/view/4329470914,2025-12-26,False,UNKNOWN,,,,,,,,True,True,,li-4329470914
+2a521a711d8571c4a31fa74fe0b023e08fb076b8,linkedin,TestHiring,Require a Standard Chartered Bank in Pune,"Pune, Maharashtra, India",UNKNOWN,https://www.linkedin.com/jobs/view/4327809572,https://www.linkedin.com/jobs/view/4327809572,2025-12-15,False,UNKNOWN,,,,,,,,True,True,,li-4327809572
+f14b755b33617a11685c681600fabccaf69884e9,linkedin,TerraGiG,Intern,"Chennai, Tamil Nadu, India",UNKNOWN,https://www.linkedin.com/jobs/view/4348776925,https://www.linkedin.com/jobs/view/4348776925,2025-12-08,False,UNKNOWN,,,,,,,,True,True,,li-4348776925
+dafcb339ca81618ba891c629664d06614f454943,linkedin,BOT Campus AI,Software Engineer Fresher,,UNKNOWN,https://www.linkedin.com/jobs/view/4324968688,https://www.linkedin.com/jobs/view/4324968688,2025-12-01,False,UNKNOWN,,,,,,,,True,True,,li-4324968688
+96f4ee76b0f6f990e5b7e4baa574832b673f3466,linkedin,Career Cartz,Top Kerala-Based Companies Offering Remote Jobs in 2025,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4251609588,https://www.linkedin.com/jobs/view/4251609588,2025-06-16,False,UNKNOWN,,,,,,,,True,True,,li-4251609588
+69a235ba71277cafa3aa38ebd3853c43e635a622,linkedin,Career Cartz,High-Paying Work from Home Jobs in Chandigarh You Can Start Today,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4249611820,https://www.linkedin.com/jobs/view/4249611820,2025-06-12,False,UNKNOWN,,,,,,,,True,True,,li-4249611820
+263f364ffaa0c2d10f7ccc1a5a7354d123ddcbed,linkedin,Career Cartz,Top Mumbai Based Companies Offering Remote Jobs,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4246612509,https://www.linkedin.com/jobs/view/4246612509,2025-06-07,False,UNKNOWN,,,,,,,,True,True,,li-4246612509
+72b1507d7203515b871a3bf3d91b7e50172bc247,linkedin,Career Cartz,Top Work from Home Jobs in Mumbai Hiring in 2025,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4244493661,https://www.linkedin.com/jobs/view/4244493661,2025-06-04,False,UNKNOWN,,,,,,,,True,True,,li-4244493661
+62508fe45b3c576c397db3a17c917d3fefe450de,linkedin,Career Cartz,High-Paying Remote Jobs in Kolkata You Can Do from Home,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4241756367,https://www.linkedin.com/jobs/view/4241756367,2025-06-01,False,UNKNOWN,,,,,,,,True,True,,li-4241756367
+98046c8fe2c23e8766f218c224239003ce3bba87,linkedin,Career Cartz,High-Demand Skills for Work from Home Jobs in Chennai,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4240651699,https://www.linkedin.com/jobs/view/4240651699,2025-05-30,False,UNKNOWN,,,,,,,,True,True,,li-4240651699
+476cf9008360c431279c64a7da5c9a028efd3a04,linkedin,Career Cartz,Top Companies Offering Remote Jobs in Pune,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4238235839,https://www.linkedin.com/jobs/view/4238235839,2025-05-27,False,UNKNOWN,,,,,,,,True,True,,li-4238235839
+f48ae718d30d5beb6308b9e99a62b25e35b5164b,linkedin,Career Cartz,Top Work from Home Jobs in Pune You Can Apply for Today,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4237577392,https://www.linkedin.com/jobs/view/4237577392,2025-05-26,False,UNKNOWN,,,,,,,,True,True,,li-4237577392
+81e369bcba00adf27bfd97db61211ee5eb42c5c7,linkedin,Career Cartz,Top Companies Offering Remote Work Opportunities in Delhi,"Patel Nagar, Delhi, India",REMOTE,https://www.linkedin.com/jobs/view/4234208735,https://www.linkedin.com/jobs/view/4234208735,2025-05-21,False,UNKNOWN,,,,,,,,True,True,,li-4234208735
